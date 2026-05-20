@@ -1,0 +1,1 @@
+from factories.assistant_factory import AssistantFactory
